@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="class="m-0 min-h-screen w-full"">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,20 +7,21 @@
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./output.css" />
   </head>
-  <body>
-    <div class="app-layout">
-      <aside class="sidebar">
+  <body class="bg-[#f5f7fa] m-0 min-h-screen w-full">
+    <div class="flex w-full min-h-screen">
+      <aside class="flex flex-col w-[280px] shrink-0 bg-white gap-[30px] p-5">
         <h1 class="font-bold text-3xl">Spend Wise</h1>
-        <nav>
-          <a href="">DashBoard</a>
-          <a href="">Transactions</a>
-          <a href="">Budget</a>
-          <a href="">Reports</a>
+        <nav class="flex flex-col gap-[20px]">
+          <a href="./index.html" class="no-underline font-bold text-lg text-[#374151] visited:text-[#69778f] hover:cursor-pointer hover:bg-[#8beda8] hover:p-[9px] hover:rounded-lg hover:text-white">DashBoard</a>
+          <a href="./transactions.html" class="no-underline font-bold text-lg text-[#374151] visited:text-[#69778f] hover:cursor-pointer hover:bg-[#8beda8] hover:p-[9px] hover:rounded-lg hover:text-white">Transactions</a>
+          <a href="./budget.html" class="no-underline font-bold text-lg text-[#374151] visited:text-[#69778f] hover:cursor-pointer hover:bg-[#8beda8] hover:p-[9px] hover:rounded-lg hover:text-white">Budget</a>
+          <a href="./reports.html" class="no-underline font-bold text-lg text-[#374151] visited:text-[#69778f] hover:cursor-pointer hover:bg-[#8beda8] hover:p-[9px] hover:rounded-lg hover:text-white">Reports</a>
         </nav>
       </aside>
-      <div class="mainContent">
-        <main>
-          <header class="header">
+      <div class="flex flex-1 bg-[#f5f7fa]">
+        <main class="flex flex-1 flex-col">
+         <header class="p-[10px] flex items-center justify-between bg-white rounded-lg m-[7px] shadow-[0_0_9px_white]">
+
             <div class="left">
               <h1 class="font-extrabold text-4xl">DashBoard</h1>
               <p class="font-bold text-lg mt-3 text-gray-600">Welcome !</p>
@@ -61,7 +62,7 @@
                 <h2 class="font-bold text-xl text-gray-700">
                   Recent Transactions
                 </h2>
-                <a href="" class="text-gray-700">View All</a>
+                <a href="./transactions.html" class="text-gray-700">View All</a>
               </div>
 
               <div class="p-3 flex justify-between items-center">
@@ -93,13 +94,17 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-5 m-3">
               <div class="bg-white rounded-xl shadow-sm p-5">
                 <h2 class="font-bold text-xl mb-4">Expense Breakdown</h2>
-                <canvas id="expenseChart"></canvas>
-                <p>Your spending by category</p>
+                <div class="h-64">
+                  <canvas id="expenseChart"></canvas>
+                  <p>Your spending by category</p>
+                </div>
               </div>
               <div class="bg-white rounded-xl shadow-sm p-5">
                 <h2 class="font-bold text-xl mb-4">Income vs Expenses</h2>
-                <canvas id="incomeExpenseChart"></canvas>
-                <p>Your monthly income and expenses</p>
+                <div class="h-64">
+                  <canvas id="incomeExpenseChart"></canvas>
+                  <p>Your monthly income and expenses</p>
+                </div>
               </div>
             </div>
           </section>

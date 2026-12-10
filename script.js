@@ -14,7 +14,7 @@ new Chart(ctx, {
 });
 
 const incomeExpenseData = {
-  label: ["October", "November", "December"],
+  labels: ["October", "November", "December"],
   datasets: [
     {
       label: "Income",
